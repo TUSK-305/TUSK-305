@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/TUSK-305">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=E6E6E6&center=true&vCenter=true&width=650&lines=Welcome+to+TUSK's+Realm+%E2%9A%94%EF%B8%8F;Cybersecurity+%26+Linux+Enthusiast+%F0%9F%9B%A1%EF%B8%8F;Python+Developer+%F0%9F%90%8D;Gamer+%26+Content+Creator+%F0%9F%8E%AE;Build+%E2%80%A2+Break+%E2%80%A2+Secure" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A8A8A8&center=true&vCenter=true&width=650&lines=Welcome+to+TUSK's+Realm+%E2%9A%94%EF%B8%8F;Cybersecurity+%26+Linux+Enthusiast+%F0%9F%9B%A1%EF%B8%8F;Python+Developer+%F0%9F%90%8D;Gamer+%26+Content+Creator+%F0%9F%8E%AE;Build+%E2%80%A2+Break+%E2%80%A2+Secure" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
@@ -129,12 +129,11 @@ Minecraft-themed web project.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TUSK-305&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&icon_color=C0C0C0&text_color=BDBDBD&bg_color=0d1117&include_all_commits=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TUSK-305&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&icon_color=C0C0C0&text_color=BDBDBD&bg_color=0d1117"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TUSK-305&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=BDBDBD&bg_color=0d1117"/>
 
 <img src="https://streak-stats.demolab.com?user=TUSK-305&theme=dark&hide_border=true&background=0d1117&ring=C0C0C0&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BDBDBD&dates=8F8F8F&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TUSK-305&bg_color=0d1117&color=C0C0C0&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" width="100%"/>
 
 </div>
 
