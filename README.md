@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="TUSK"/>
+<img src="./tusk-banner.svg" width="100%" alt="TUSK"/>
 
 <br/>
 
